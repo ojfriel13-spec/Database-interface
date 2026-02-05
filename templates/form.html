@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{% block content %}
+<form method="post">
+  <div class="form-group">
+    <label>Comment</label>
+    <textarea
+      name="comment"
+      class="form-control"
+      rows="3"
+      required
+    >{{ comment.comment if comment else "" }}</textarea>
+  </div>
+
+  <div class="form-group">
+    <label>Type</label>
+    <input
+      type="text"
+      name="comment_type"
+      class="form-control"
+      value="{{ comment.comment_type if comment else '' }}"
+    />
+  </div>
+
+  <div class="form-group">
+    <label>Severity</label>
+    <input
+      type="text"
+      name="severity"
+      class="form-control"
+      value="{{ comment.severity if comment else '' }}"
+    />
+  </div>
+
+  <div class="form-group">
+    <label>Category</label>
+    <input
+      type="text"
+      name="category"
+      class="form-control"
+      value="{{ comment.category if comment else '' }}"
+    />
+  </div>
+
+  <div class="form-group">
+    <label>Example fix</label>
+    <textarea
+      name="example_fix"
+      class="form-control"
+      rows="2"
+    >{{ comment.example_fix if comment else "" }}</textarea>
+  </div>
+
+  <div class="form-group">
+    <label>Source table (results / conclusions)</label>
+    <input
+      type="text"
+      name="source_table"
+      class="form-control"
+      value="{{ comment.source_table if comment else '' }}"
+    />
+  </div>
+
+  <button type="submit" class="btn btn-success">Save</button>
+  <a href="{{ url_for('index') }}" class="btn btn-secondary">Cancel</a>
+</form>
+{% endblock %}

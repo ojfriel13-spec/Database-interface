@@ -1,0 +1,11 @@
+comment,comment_type,severity,category,example_fix
+"There are spelling mistakes that could be avoided.",spelling,medium,results,"Run a spell-check and carefully proofread the text."
+"Sentence construction is faulty and the phrasing is awkward.",spelling,medium,results,"Simplify the sentence and break long sentences into shorter ones."
+"Sentence length is a problem in that some sentences are over-long.",spelling,medium,results,"Split long sentences into two or three shorter ones."
+"Punctuation needs attention in the results section.",spelling,medium,results,"Review comma, full stop, and apostrophe use."
+"Mobile phone text-syndrome affects the clarity of the results.",spelling,medium,results,"Avoid abbreviations and use full academic words."
+"The results section lacks clear topic sentences.",structure,high,results,"Add a clear opening sentence that states the main point of each paragraph."
+"The description of the results is too vague.",clarity,medium,results,"Use more precise language and refer to specific data values."
+"Important trends in the results are not explained.",analysis,high,results,"Describe the main patterns and trends shown by the data."
+"There is unnecessary repetition in the results.",style,low,results,"Remove repeated ideas and keep only the most useful sentences."
+"Tables and figures in the results are not properly referred to.",referencing,medium,results,"Refer to each table/figure clearly in the text (e.g. 'see Table 1')."

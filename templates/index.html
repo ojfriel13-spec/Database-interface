@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block content %}
+<a href="{{ url_for('add_comment') }}" class="btn btn-primary mb-3">Add comment</a>
+
+<form method="get" class="form-inline mb-3">
+  <label class="mr-2">Filter by type:</label>
+  <input
+    class="form-control mr-2"
+    type="text"
+    name="type"
+    value="{{ request.args.get('type', '') }}"
+  />
+  <button class="btn btn-secondary" type="submit">Apply</button>
+  <a href="{{ url_for('index') }}" class="btn btn-link">Clear</a>
+</form>
+
+<table class="table table-bordered table-striped">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Comment</th>
+      <th>Type</th>
+      <th>Severity</th>
+      <th>Category</th>
+      <th>Source</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for c in comments %}
+    <tr>
+      <td>{{ c.id }}</td>
+      <td>{{ c.comment }}</td>
+      <td>{{ c.comment_type }}</td>
+      <td>{{ c.severity }}</td>
+      <td>{{ c.category }}</td>
+      <td>{{ c.source_table }}</td>
+      <td>
+        <a
+          href="{{ url_for('edit_comment', comment_id=c.id) }}"
+          class="btn btn-sm btn-outline-primary"
+          >Edit</a
+        >
+        <a
+          href="{{ url_for('delete_comment', comment_id=c.id) }}"
+          class="btn btn-sm btn-outline-danger"
+          onclick="return confirm('Delete this comment?');"
+          >Delete</a
+        >
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

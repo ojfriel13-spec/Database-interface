@@ -1,0 +1,6 @@
+comment,comment_type,severity,category,example_fix
+"The conclusion does not summarise the main findings.",structure,high,conclusions,"Add 2–3 sentences that clearly summarise the key results."
+"The conclusion introduces new ideas not discussed earlier.",structure,medium,conclusions,"Remove new information and only restate what was covered in the main body."
+"The conclusion is too short and lacks impact.",clarity,medium,conclusions,"Expand the conclusion with a clear final message about the importance of the work."
+"The conclusion does not answer the research question clearly.",clarity,high,conclusions,"Directly state how the results answer the research question."
+"The conclusion repeats the introduction instead of reflecting on the results.",style,low,conclusions,"Focus on what was found rather than repeating background information."
